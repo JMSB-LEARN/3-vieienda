@@ -1,14 +1,17 @@
+// Authot:JMSB
+// Date: 30/10/2025
 // main.dart
-import 'Vivienda.dart'; // Importa la clase Vivienda desde vivienda.dart
+import 'Casa.dart';
+import 'Piso.dart';
 
 void main() {
   // Usando constructor principal
-  Vivienda v1 = Vivienda(120, 2, true, 2015);
+  Casa v1 = Casa(120, 2, true, 2015,true,true);
   print('V1 - Plantas: ${v1.plantas}');
   print('V1 - Año de construcción: ${v1.creada()}');
 
   // Usando constructor sinPlantas
-  Vivienda v2 = Vivienda.sinPlantas(80, false, 2020);
+  Piso v2 = Piso.lujo(80,2, false, 2020);
   print('V2 - Plantas: ${v2.plantas}');
   print('V2 - Año de construcción: ${v2.creada()}');
 
