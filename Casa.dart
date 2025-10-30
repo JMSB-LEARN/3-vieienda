@@ -19,7 +19,7 @@ class Casa extends Vivienda {
     this.patio
   ) : super(superficie, plantas, garaje, anioConstruccion);
 
-    // Constructor principal
+    // Constructor Buena
   Casa.buena(
     int superficie,
     int plantas,
@@ -29,7 +29,7 @@ class Casa extends Vivienda {
     patio=true;
     jardin=true;
   }
-  
+
   @override
   void mostrarInfo() {
     print('Casa de $plantas plantas, ${superficie}m²');
